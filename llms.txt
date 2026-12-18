@@ -19,3 +19,11 @@
 - [İletişim (Türkçe)](https://omidam81.github.io/ai-portfolio/contact-tr.html): İş fırsatları ve proje iş birlikleri.
 - [Project discovery assistant (English)](https://omidam81.github.io/ai-portfolio/discovery.html): Clarify business and technical requirements, then review and send a private project brief.
 - [Proje keşif asistanı (Türkçe)](https://omidam81.github.io/ai-portfolio/discovery-tr.html): İş ve teknik gereksinimleri görüşerek onaylanan özeti iletin.
+
+## Omid AI — public agent
+- [English agent chat](https://omidam81.github.io/ai-portfolio/agent.html): professional profile, AI project fit and requirements.
+- [Türkçe ajan](https://omidam81.github.io/ai-portfolio/agent-tr.html): profesyonel profil ve proje gereksinimleri.
+- [A2A agent card](https://omid-project-discovery.omid-am88.workers.dev/.well-known/agent-card.json): synchronous text messages; pass prior turns explicitly in metadata.history.
+- [MCP server](https://omid-project-discovery.omid-am88.workers.dev/mcp): public read-only profile, projects, conversation and project brief tools.
+- [Machine-readable profile](https://omid-project-discovery.omid-am88.workers.dev/api/agent/profile).
+- [Codementor](https://www.codementor.io/@behnamanjomruz).
