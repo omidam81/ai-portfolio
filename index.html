@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111416"><meta name="description" content="Omid Amirihosseini, AI Engineer and Frontier Deployment Engineer in Türkiye. Production RAG, LLM orchestration, MSc AI specialization, 200+ projects. Open to AI roles."><title>Omid Amirihosseini | AI Engineer &amp; Frontier Deployment Engineer</title><style>
+:root{color-scheme:dark;--bg:#111416;--surface:#171c1e;--surface2:#1b2224;--line:#303b3d;--text:#f1f2ec;--soft:#ced7d4;--muted:#a0b1af;--accent:#b6e6cc;--accent-dark:#162a22;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.65;letter-spacing:-.012em}h1,h2,h3,p,dl,dd,figure,blockquote{margin:0}a{color:inherit;text-decoration:none;transition:color .18s,background .18s,border .18s}a:hover{color:var(--accent)}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.shell{width:min(calc(100% - 88px),var(--max));margin:0 auto}.skip{position:absolute;top:-70px;left:10px;background:var(--accent);color:#14201a;padding:10px 15px;z-index:10}.skip:focus{top:12px}.header{border-bottom:1px solid var(--line);padding:24px 0;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;white-space:nowrap;font-weight:650;letter-spacing:-.03em}.mark{display:flex;width:35px;height:35px;align-items:center;justify-content:center;border:1px solid var(--line);background:#171e1f;border-radius:3px;font-weight:650;font-size:.88rem;color:var(--accent);letter-spacing:-.09em}.header-right{display:flex;gap:23px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.nav{display:flex;gap:21px;align-items:center;flex-wrap:wrap}.nav a{font-size:.91rem;color:var(--soft);white-space:nowrap}.nav a:hover{color:var(--accent)}.lang{display:flex;align-items:center;border:1px solid var(--line);padding:3px;gap:3px;border-radius:4px;flex:none}.lang a{padding:5px 9px;border:0;border-radius:2px;background:transparent;color:var(--muted);font-size:.83rem;font-weight:600;line-height:1.35}.lang a[aria-current="page"]{color:var(--accent-dark);background:var(--accent)}.lang a:hover:not([aria-current="page"]){color:var(--accent)}
+.hero{padding:80px 0 60px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(285px,.8fr);gap:56px;align-items:center}.intro-label{font-size:.92rem;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:10px;margin-bottom:25px}.intro-label::before{content:"";width:22px;height:1px;background:var(--accent)}.hero h1{font-size:clamp(3rem,5.6vw,5.25rem);font-weight:520;letter-spacing:-.07em;line-height:1.04}.hero h1 span{display:block;font-size:.64em;line-height:1.12;letter-spacing:-.055em;font-weight:450;color:var(--soft);margin-top:9px}.hero-lead{font-size:1.2rem;line-height:1.7;color:var(--soft);max-width:725px;margin-top:27px}.hero-lead+.hero-secondary{margin-top:15px}.hero-secondary{color:var(--muted);max-width:680px;font-size:1.02rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;font-size:.94rem;font-weight:650;border:1px solid var(--line);border-radius:3px;line-height:1.3}.btn.primary{background:var(--accent);border-color:var(--accent);color:#15251e}.btn.primary:hover{background:#d1f4e0;border-color:#d1f4e0;color:#15251e}.btn.secondary{color:var(--text)}.btn.secondary:hover{border-color:var(--accent);color:var(--accent)}.profile-panel{border:1px solid var(--line);background:var(--surface);padding:26px 25px 20px;border-radius:4px}.profile-panel h2{font-size:.98rem;font-weight:600;letter-spacing:.01em;padding-bottom:18px;border-bottom:1px solid var(--line);color:var(--text)}.profile-panel dl>div{padding:17px 0;border-bottom:1px solid var(--line)}.profile-panel dl>div:last-child{border-bottom:0;padding-bottom:0}.profile-panel dt{color:var(--muted);font-size:.81rem;margin-bottom:5px;line-height:1.4}.profile-panel dd{color:var(--soft);font-size:.98rem;font-weight:500;line-height:1.45}.profile-panel .profile-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:21px;padding-top:18px;border-top:1px solid var(--line);font-size:.9rem;color:var(--accent)}.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.metric{padding:24px 21px}.metric:first-child{padding-left:0}.metric+.metric{border-left:1px solid var(--line)}.metric strong{display:block;font-size:clamp(1.8rem,3vw,2.65rem);font-weight:520;letter-spacing:-.065em;line-height:1.25}.metric span{display:block;margin-top:5px;font-size:.91rem;color:var(--muted);line-height:1.43}.section{padding:72px 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end;gap:40px;margin:0 0 30px}.section-head h2,.section-title{font-size:clamp(2.15rem,4vw,3.35rem);font-weight:500;letter-spacing:-.06em;line-height:1.12}.section-head>p{color:var(--muted);font-size:1.02rem;max-width:585px;line-height:1.6}.eyebrow{color:var(--accent);font-size:.81rem;letter-spacing:.065em;line-height:1.4;text-transform:uppercase;font-weight:600;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.feature{border:1px solid var(--line);border-radius:4px;background:var(--surface);padding:32px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(265px,.84fr);gap:40px}.feature h3{font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.044em;line-height:1.14;font-weight:520;margin-top:14px}.feature-intro{color:var(--soft);font-size:1.06rem;line-height:1.65;margin-top:16px}.feature dl{margin-top:23px;display:grid;gap:17px}.feature dt,.case-detail dt{color:var(--text);font-size:.91rem;font-weight:650;margin-bottom:4px}.feature dd,.case-detail dd{color:var(--soft);font-size:.98rem;line-height:1.63}.feature ul{padding:0 0 0 19px;margin:5px 0 0;color:var(--soft)}.feature li{padding-left:1px;margin:4px 0;font-size:.98rem}.feature li::marker{color:var(--accent)}.tags{display:flex;flex-wrap:wrap;gap:7px 8px;margin-top:19px}.tags span{display:inline-flex;border:1px solid #344344;border-radius:3px;padding:4px 8px;color:#c4d2cd;font-size:.82rem;line-height:1.35}.diagram{align-self:center;padding:24px 20px;border:1px solid var(--line);border-radius:4px;background:#111819}.diagram h4{font-size:.89rem;color:var(--muted);font-weight:600;margin:0 0 15px}.diagram-node{position:relative;padding:13px 14px;border:1px solid #344344;background:var(--surface2);border-radius:3px;color:var(--text);margin-bottom:22px;line-height:1.3}.diagram-node:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-22px;width:1px;height:21px;background:#556b65}.diagram-node:last-child{margin-bottom:0;border-color:#83b8a0;background:#182925;color:var(--accent)}.diagram-node strong{display:block;font-size:.91rem;font-weight:600}.diagram-node small{display:block;font-size:.82rem;color:var(--muted);margin-top:5px;line-height:1.4}.diagram-note{margin-top:15px;color:var(--muted);font-size:.81rem}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:30px}.project-card{border-top:1px solid var(--line);padding:24px 0 3px;display:flex;flex-direction:column}.project-card .eyebrow{font-size:.76rem;margin-bottom:11px;color:var(--muted)}.project-card h3{font-size:1.42rem;font-weight:550;line-height:1.23;letter-spacing:-.033em;margin-bottom:12px}.project-context{color:var(--soft);font-size:1.02rem}.case-detail{display:grid;gap:14px;margin:17px 0;flex:1}.project-card .tags{margin-top:4px}.skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.skill-item{border-top:1px solid var(--line);padding-top:20px}.skill-item h3{font-size:1.25rem;font-weight:550;letter-spacing:-.025em;margin-bottom:11px}.skill-item p{color:var(--soft);font-size:.97rem}.skill-item .tags{margin-top:17px}.delivery{margin-top:41px;padding-top:28px;border-top:1px solid var(--line)}.delivery h3.delivery-title{font-size:1.65rem;letter-spacing:-.035em;font-weight:500;margin-bottom:20px}.delivery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.delivery-step{padding-top:8px;position:relative}.step-mark{display:block;height:3px;width:100%;background:linear-gradient(90deg,var(--accent) 15%,var(--line) 15%);margin-bottom:16px}.delivery-step h3{font-size:1.06rem;font-weight:650;margin-bottom:10px;line-height:1.4}.delivery-step p{font-size:.92rem;color:var(--muted);line-height:1.62}.career{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.45fr);gap:40px}.career-copy h2{margin-bottom:16px}.career-copy>p{color:var(--muted);max-width:350px}.experience-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:6px;padding:21px 0;border-top:1px solid var(--line)}.experience-item:first-child{border-top:0;padding-top:0}.experience-item h3{font-size:1.2rem;line-height:1.3;font-weight:600;letter-spacing:-.015em}.role{color:var(--muted);font-size:.92rem;margin-top:5px}.period{color:var(--muted);font-size:.85rem;padding-top:3px;white-space:nowrap}.experience-description{grid-column:1/-1;color:var(--soft);font-size:.99rem;line-height:1.65}.academic{margin-top:32px;background:var(--surface);border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:3px;padding:25px 27px}.academic h3{font-size:1.3rem;font-weight:550;letter-spacing:-.025em;margin-bottom:8px}.academic .degree{color:var(--accent);font-weight:600;font-size:.93rem;margin-bottom:12px}.academic p{color:var(--soft);font-size:1rem}.academic .bachelor{font-size:.89rem;color:var(--muted);margin-top:16px;padding-top:13px;border-top:1px solid var(--line)}.testimonials{display:grid;grid-template-columns:1fr 1fr;gap:28px}.testimonial{border:1px solid var(--line);border-radius:4px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;gap:23px}.testimonial:first-child{background:var(--surface)}.testimonial blockquote{font-size:1.08rem;line-height:1.66;color:var(--soft);letter-spacing:-.015em}.testimonial figcaption{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:3px}.testimonial strong{font-weight:600;font-size:.96rem}.testimonial figcaption span{color:var(--muted);font-size:.87rem}.contact{padding:65px 0 50px;display:grid;grid-template-columns:1.2fr 1fr;gap:55px;align-items:center}.contact h2{font-size:clamp(2.2rem,4vw,3.55rem);line-height:1.09;letter-spacing:-.055em;font-weight:500}.contact p{font-size:1.06rem;color:var(--soft);margin-top:18px;max-width:600px}.contact-panel{border:1px solid var(--line);padding:25px;background:var(--surface);border-radius:4px}.contact-panel .email{color:var(--accent);display:block;font-size:clamp(1rem,2vw,1.5rem);letter-spacing:-.035em;overflow-wrap:anywhere;padding:0 0 16px;border-bottom:1px solid var(--line)}.contact-panel .profile-links{display:flex;gap:19px;flex-wrap:wrap;margin-top:16px;font-size:.94rem}.footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding:22px 0 28px;color:var(--muted);font-size:.85rem}
+@media(max-width:1020px){.shell{width:calc(100% - 64px)}.header{gap:15px}.header-right{gap:16px}.nav{gap:14px}.hero{gap:30px;padding-top:65px}.feature{gap:26px;padding:28px}.delivery-grid{gap:17px}}
+@media(max-width:800px){.shell{width:calc(100% - 44px)}.header{align-items:flex-start;flex-direction:column;gap:15px}.header-right{justify-content:space-between;width:100%}.hero{grid-template-columns:1fr;gap:28px;padding-top:48px}.profile-panel dl{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.profile-panel dl>div{padding:13px 0}.profile-panel dl>div:last-child{padding-bottom:13px;border-bottom:1px solid var(--line)}.profile-panel .profile-links{border:0;padding-top:0}.section{padding:53px 0}.feature{grid-template-columns:1fr}.diagram{max-width:100%;padding:20px}.diagram-node{max-width:100%}.section-head{grid-template-columns:1fr;gap:17px}.skill-grid{grid-template-columns:1fr 1fr}.delivery-grid{grid-template-columns:1fr 1fr;gap:24px}.career{grid-template-columns:1fr;gap:24px}.career-copy>p{max-width:none}.contact{grid-template-columns:1fr;gap:24px;padding:48px 0}.metric{padding:19px 13px}.metric strong{font-size:clamp(1.55rem,3.9vw,2.1rem)}.metric span{font-size:.85rem}}
+@media(max-width:540px){.shell{width:calc(100% - 34px)}.header{padding:20px 0}.nav{gap:13px 15px}.nav a{font-size:.85rem}.header-right{gap:10px}.lang a{padding:5px 9px}.hero{padding:49px 0 39px}.hero h1{font-size:clamp(2.9rem,11vw,4rem)}.hero h1 span{font-size:.62em}.hero-lead{font-size:1.08rem;margin-top:23px}.hero-secondary{font-size:.95rem}.actions{gap:10px}.btn{padding:12px 15px;flex:auto}.profile-panel{padding:21px 18px}.profile-panel dl{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.metric{padding:17px 12px}.metric:first-child{padding-left:12px}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid var(--line)}.metric span{font-size:.88rem}.feature{padding:22px 18px;gap:23px}.section{padding:46px 0}.project-grid,.testimonials,.skill-grid{grid-template-columns:1fr;gap:23px}.project-card{padding-top:20px}.delivery-grid{grid-template-columns:1fr;gap:15px}.delivery-step{padding-top:0}.academic{padding:21px 18px}.testimonial{padding:20px;gap:17px}.experience-item{grid-template-columns:1fr}.period{grid-row:2;padding:0}.contact-panel{padding:21px}.footer{font-size:.8rem}.nav a{white-space:normal}.tag{font-size:.8rem}}
+html[lang="tr"] .hero h1{font-size:clamp(2.75rem,5.2vw,4.8rem)}html[lang="tr"] .hero h1 span{font-size:.65em}html[lang="tr"] .tags span{overflow-wrap:anywhere}html[lang="tr"] .metric span{overflow-wrap:anywhere}
+@media(max-width:540px){html[lang="tr"] .hero h1{font-size:clamp(2.55rem,10vw,3.6rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style><meta name="author" content="Omid Amirihosseini"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><meta property="og:type" content="profile"><meta property="og:site_name" content="Omid Amirihosseini"><meta property="og:title" content="Omid Amirihosseini | AI Engineer &amp; Frontier Deployment Engineer"><meta property="og:description" content="Omid Amirihosseini, AI Engineer and Frontier Deployment Engineer in Türkiye. Production RAG, LLM orchestration, MSc AI specialization, 200+ projects. Open to AI roles."><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="profile:first_name" content="Omid"><meta property="profile:last_name" content="Amirihosseini"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Omid Amirihosseini | AI Engineer &amp; Frontier Deployment Engineer"><meta name="twitter:description" content="Omid Amirihosseini, AI Engineer and Frontier Deployment Engineer in Türkiye. Production RAG, LLM orchestration, MSc AI specialization, 200+ projects. Open to AI roles."><link rel="canonical" href="https://omidam81.github.io/ai-portfolio/"><link rel="alternate" href="https://omidam81.github.io/ai-portfolio/" hreflang="en"><link rel="alternate" href="https://omidam81.github.io/ai-portfolio/tr/" hreflang="tr"><link rel="alternate" href="https://omidam81.github.io/ai-portfolio/" hreflang="x-default"><meta property="og:url" content="https://omidam81.github.io/ai-portfolio/"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "name": "Omid Amirihosseini | AI Engineer & Frontier Deployment Engineer",
+  "description": "Omid Amirihosseini, AI Engineer and Frontier Deployment Engineer in Türkiye. Production RAG, LLM orchestration, MSc AI specialization, 200+ projects. Open to AI roles.",
+  "inLanguage": "en",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://omidam81.github.io/ai-portfolio/#omid-amirihosseini",
+    "name": "Omid Amirihosseini",
+    "jobTitle": [
+      "AI Engineer",
+      "Frontier Deployment Engineer"
+    ],
+    "description": "AI Engineer and Frontier Deployment Engineer with an MSc specialization in AI, 20+ years of programming experience, 2+ years in applied AI and frontier deployment, 200+ completed projects and 20+ enterprise projects.",
+    "sameAs": [
+      "https://www.linkedin.com/in/omidam81/",
+      "https://github.com/omidam81",
+      "https://www.upwork.com/freelancers/~013bf85ad571d14306"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "TraQ"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Tabriz"
+    },
+    "knowsAbout": [
+      "Artificial intelligence",
+      "Frontier deployment",
+      "Retrieval-augmented generation (RAG)",
+      "Large language models (LLMs)",
+      "LLM orchestration",
+      "AI evaluation",
+      "Machine learning",
+      "Python",
+      "LangChain",
+      "Pinecone",
+      "TensorFlow",
+      "Deepgram",
+      "AWS",
+      "Production software engineering"
+    ],
+    "knowsLanguage": [
+      "en",
+      "tr",
+      "fa"
+    ],
+    "workLocation": {
+      "@type": "Country",
+      "name": "Türkiye"
+    },
+    "url": "https://omidam81.github.io/ai-portfolio/"
+  },
+  "url": "https://omidam81.github.io/ai-portfolio/"
+}</script></head><body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell"><header class="header"><a href="#top" class="brand"><span class="mark" aria-hidden="true">OA</span>Omid Amirihosseini</a><div class="header-right"><nav class="nav" aria-label="Main navigation">
+<a href="#work">AI projects</a>
+<a href="#expertise">Expertise</a>
+<a href="#experience">Experience</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav><div class="lang" role="group" aria-label="Language"><a lang="en" href="./" hreflang="en" aria-current="page">English</a><a lang="tr" href="tr/" hreflang="tr">Türkçe</a></div></div></header><main id="main">
+<section class="hero" aria-labelledby="hero-title"><div>
+<p class="intro-label">Omid Amirihosseini | Applied AI &amp; software engineering</p>
+<h1 id="hero-title">AI Engineer<span>&amp; Frontier Deployment Engineer</span></h1>
+<p class="hero-lead">I engineer AI systems that move beyond prototypes and into real products. My work combines production RAG and LLM orchestration, hands-on software development, and the mathematical foundations of artificial intelligence.</p>
+<p class="hero-secondary">With a master’s specialization in AI, over 20 years of programming experience and 2+ years in applied AI and frontier deployment, I help teams translate complex business requirements into dependable solutions.</p>
+<div class="actions">
+<a class="btn primary" href="mailto:omid.am88@gmail.com">Discuss an opportunity</a>
+<a class="btn secondary" href="#work">Explore AI projects</a>
+</div></div>
+<aside class="profile-panel" aria-label="Professional profile">
+<h2>Professional profile</h2>
+<dl>
+<div>
+<dt>Current work</dt>
+<dd>Production AI systems at TraQ</dd>
+</div>
+<div>
+<dt>Primary focus</dt>
+<dd>RAG, LLM workflows and AI deployment</dd>
+</div>
+<div>
+<dt>Academic foundation</dt>
+<dd>Master’s in Computer Science, AI specialization</dd>
+</div>
+<div>
+<dt>Location &amp; availability</dt>
+<dd>Türkiye · Open to remote AI roles</dd>
+</div>
+</dl><div class="profile-links">
+<a href="https://www.linkedin.com/in/omidam81/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/omidam81" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.codementor.io/@behnamanjomruz" target="_blank" rel="noopener noreferrer">Codementor</a>
+<a href="https://www.upwork.com/freelancers/~013bf85ad571d14306" target="_blank" rel="noopener noreferrer">Upwork</a>
+</div></aside></section>
+<section class="metrics" aria-label="Professional highlights">
+<div class="metric">
+<strong>200+</strong>
+<span>Completed projects</span>
+</div>
+<div class="metric">
+<strong>20+</strong>
+<span>Enterprise projects</span>
+</div>
+<div class="metric">
+<strong>2+ years</strong>
+<span>AI &amp; frontier deployment</span>
+</div>
+<div class="metric">
+<strong>20+ years</strong>
+<span>Programming experience</span>
+</div>
+</section><section class="section" id="work" aria-labelledby="work-title">
+<div class="section-head"><h2 id="work-title">AI project portfolio</h2><p>Selected work demonstrating how I connect AI models, business data and product engineering — with an emphasis on actual implementation.</p></div>
+<article class="feature"><div>
+<p class="eyebrow">Featured project · TraQ · Production AI</p>
+<h3>Call intelligence &amp; RAG search</h3>
+<p class="feature-intro">At TraQ, I work on production AI functionality that makes recorded conversations and business information more useful through context-grounded search and multi-model workflows.</p>
+<dl><div>
+<dt>The problem</dt>
+<dd>Business conversations contain valuable context, but finding relevant information across recordings and company data can be time-consuming.</dd>
+</div><div>
+<dt>My engineering contribution</dt>
+<dd><ul>
+<li>Built production RAG-based search and integrated relevant context retrieval.</li>
+<li>Orchestrated multiple model calls within a single AI search workflow.</li>
+<li>Contributed across AI-powered call analysis, backend services and product integration.</li>
+</ul></dd></div><div>
+<dt>Delivered capability</dt>
+<dd>A production search workflow that enables users to query business context across recorded conversations.</dd>
+</div></dl>
+<div class="tags"><span>RAG</span><span>LLM orchestration</span><span>Vector retrieval</span><span>Backend integration</span></div>
+</div><aside class="diagram" aria-label="Conceptual RAG workflow">
+<h4>High-level AI workflow</h4>
+<div class="diagram-node">
+<strong>Business information</strong>
+<small>Recorded conversations and context</small>
+</div>
+<div class="diagram-node">
+<strong>Retrieve context</strong>
+<small>Relevant information for the query</small>
+</div>
+<div class="diagram-node">
+<strong>Orchestrate models</strong>
+<small>Multiple model interactions</small>
+</div>
+<div class="diagram-node">
+<strong>Grounded response</strong>
+<small>Context-aware search output</small>
+</div>
+</aside></article><div class="project-grid">
+<article class="project-card"><p class="eyebrow">Generative AI · Semantic search</p><h3>LLM &amp; vector search integration</h3><p class="project-context">Connecting large language models to relevant information improves usefulness in knowledge-intensive applications.</p><dl class="case-detail"><div><dt>My contribution</dt><dd>Worked with Pinecone vector search and LangChain to connect retrieval with ChatGPT in RAG-oriented applications, combining semantic search with LLM context.</dd></div><div><dt>Application</dt><dd>Knowledge retrieval and context-grounded responses using existing information sources.</dd></div></dl><div class="tags"><span>LangChain</span><span>Pinecone</span><span>ChatGPT</span><span>RAG</span></div></article>
+<article class="project-card"><p class="eyebrow">Speech AI · Data processing</p><h3>Audio capture &amp; AI transcription</h3><p class="project-context">Speech AI depends on reliable capture and preparation of audio, especially when a recording is paused and resumed.</p><dl class="case-detail"><div><dt>My contribution</dt><dd>Built browser recording with pause/resume storage, audio merging and Deepgram transcription integration; used audio processing to prepare the input files.</dd></div><div><dt>Application</dt><dd>Transform recorded audio into text for downstream search, analysis and AI-enabled workflows.</dd></div></dl><div class="tags"><span>Deepgram</span><span>MediaRecorder</span><span>FFmpeg</span><span>IndexedDB</span></div></article>
+<article class="project-card"><p class="eyebrow">Computer vision · Model modernization</p><h3>Deep learning image segmentation</h3><p class="project-context">Deep-learning systems need to remain maintainable as frameworks evolve.</p><dl class="case-detail"><div><dt>My contribution</dt><dd>Worked on an existing image-segmentation pipeline, migrating the TensorFlow 1 implementation to TensorFlow 2 and updating the model code for the newer framework.</dd></div><div><dt>Application</dt><dd>Maintain and modernize computer-vision software rather than treating machine learning as an isolated experiment.</dd></div></dl><div class="tags"><span>Python</span><span>TensorFlow</span><span>Computer vision</span></div></article>
+<article class="project-card"><p class="eyebrow">Applied ML · Forecasting</p><h3>Predictive analytics platform</h3><p class="project-context">Business forecasting is a practical application of machine learning beyond generative AI.</p><dl class="case-detail"><div><dt>My contribution</dt><dd>Developed predictive sales-trend models using Python and Node.js, connecting historical business data with forecasting functionality.</dd></div><div><dt>Application</dt><dd>Support sales-trend analysis and forward-looking business decisions.</dd></div></dl><div class="tags"><span>Python</span><span>Node.js</span><span>Predictive modeling</span></div></article>
+</div></section><section class="section" id="expertise" aria-labelledby="expertise-title">
+<div class="section-head"><h2 id="expertise-title">Technical expertise</h2><p>I combine applied AI, software architecture and direct collaboration with customers — the engineering discipline required to move a promising idea into a real product.</p></div>
+<div class="skill-grid">
+<article class="skill-item"><h3>Applied AI &amp; LLM systems</h3><p>Build retrieval-based applications, LLM workflows and AI-enabled product functionality; understand the model’s role in a larger system.</p><div class="tags"><span>Python</span><span>LLM APIs</span><span>RAG</span><span>LangChain</span><span>Pinecone</span><span>TensorFlow</span></div></article>
+<article class="skill-item"><h3>Frontier deployment &amp; evaluation</h3><p>Translate requirements into prototypes, integrate AI into existing workflows, identify failure cases, evaluate behavior and improve reliability.</p><div class="tags"><span>Model orchestration</span><span>AI agents</span><span>Evaluation</span><span>Customer workflows</span></div></article>
+<article class="skill-item"><h3>Production engineering</h3><p>Bring 10+ years of AWS experience to the integration around AI: data ingestion, backend services, APIs, databases, cloud deployment and the frontend experience.</p><div class="tags"><span>Node.js</span><span>TypeScript</span><span>AWS</span><span>React</span><span>MongoDB</span><span>Supabase</span></div></article>
+</div><div class="delivery">
+<h3 class="delivery-title">How I approach an AI deployment</h3>
+<div class="delivery-grid">
+<article class="delivery-step"><span class="step-mark" aria-hidden="true"></span><h3>Understand the workflow</h3><p>Clarify the user problem, existing systems, data and what a successful solution should accomplish.</p></article>
+<article class="delivery-step"><span class="step-mark" aria-hidden="true"></span><h3>Prototype with purpose</h3><p>Choose the model and retrieval approach, test realistic scenarios and identify limitations early.</p></article>
+<article class="delivery-step"><span class="step-mark" aria-hidden="true"></span><h3>Integrate into the product</h3><p>Connect AI capabilities with APIs, data flows and the existing user experience.</p></article>
+<article class="delivery-step"><span class="step-mark" aria-hidden="true"></span><h3>Evaluate and improve</h3><p>Inspect outputs, identify failure patterns and iterate on quality and reliability.</p></article>
+</div></div></section><section class="section career" id="experience" aria-labelledby="experience-title"><div class="career-copy">
+<h2 class="section-title" id="experience-title">Experience &amp; education</h2>
+<p>An AI specialization built on a long career in software engineering, production delivery and technical leadership.</p>
+</div><div class="experiences">
+<article class="experience-item"><div><h3>TraQ</h3><p class="role">Software Developer</p></div><p class="period">Nov 2025 – Present</p><p class="experience-description">Develop production AI search and information-retrieval capabilities, LLM orchestration and AI-powered call-analysis workflows. Contribute across backend integrations and desktop application development.</p></article>
+<article class="experience-item"><div><h3>Independent engineering &amp; consulting</h3><p class="role">Senior Software Engineer</p></div><p class="period">Feb 2012 – Present</p><p class="experience-description">Deliver software for international clients across web applications, API integrations, data systems, automation and cloud deployments. Work directly with stakeholders to clarify requirements, own technical decisions and deliver usable systems.</p></article>
+<article class="experience-item"><div><h3>SkootJobs</h3><p class="role">CTO · Engineering leadership</p></div><p class="period">2016 – 2018</p><p class="experience-description">Led technical development of a recruitment platform, contributing to product architecture, engineering delivery and technical decisions.</p></article>
+<article class="academic">
+<h3>University of Tabriz</h3>
+<p class="degree">MSc in Computer Science · Artificial Intelligence specialization</p>
+<p>My academic foundation goes beyond using AI tools. A background in AI theory, mathematical and statistical reasoning, machine learning and algorithmic problem-solving helps me reason about model behavior, select appropriate methods and understand engineering trade-offs during deployment.</p>
+<p class="bachelor">BSc in Computer Science · University of Tabriz</p>
+</article></div></section><section class="section" id="testimonials" aria-labelledby="testimonials-title">
+<div class="section-head"><h2 id="testimonials-title">Client testimonials</h2><p>Selected feedback on technical expertise, reliability and delivery.</p></div>
+<div class="testimonials">
+<figure class="testimonial"><blockquote>“Omid demonstrates a high degree of technical expertise. His aptitude for understanding clients’ needs makes him stand out from other contractors.”</blockquote><figcaption><strong>Azita Gandjei</strong><span>Client · Product development</span></figcaption></figure>
+<figure class="testimonial"><blockquote>“He gets it right the first time and is the most reliable developer I have ever worked with.”</blockquote><figcaption><strong>Client feedback</strong><span>Website recovery</span></figcaption></figure>
+<figure class="testimonial"><blockquote>“Perfect work.”</blockquote><figcaption><strong>Client feedback</strong><span>Front-end development</span></figcaption></figure>
+<figure class="testimonial"><blockquote>“The work consisted of converting 21 web pages from PSD to HTML, and be totally responsive for web and mobile. He made a really good work...”</blockquote><figcaption><strong>Client feedback</strong><span>Responsive website implementation</span></figcaption></figure>
+</div></section><section class="contact" id="contact" aria-labelledby="contact-title"><div>
+<h2 id="contact-title">Let’s turn an AI opportunity into a working system.</h2>
+<p>I’m open to AI Engineer and Frontier Deployment Engineer roles, remote opportunities and project-based collaboration. If you need someone who understands AI theory and can also build and deliver production software, let’s talk.</p>
+<div class="actions">
+<a class="btn primary" href="mailto:omid.am88@gmail.com">Email me</a>
+<a class="btn secondary" href="https://www.linkedin.com/in/omidam81/" target="_blank" rel="noopener noreferrer">View LinkedIn profile</a>
+</div></div><div class="contact-panel"><a class="email" href="mailto:omid.am88@gmail.com">omid.am88@gmail.com</a><div class="profile-links">
+<a href="https://www.linkedin.com/in/omidam81/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/omidam81" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.codementor.io/@behnamanjomruz" target="_blank" rel="noopener noreferrer">Codementor</a>
+<a href="https://www.upwork.com/freelancers/~013bf85ad571d14306" target="_blank" rel="noopener noreferrer">Upwork</a>
+</div></div></section></main><footer class="footer"><span>© 2026 Omid Amirihosseini</span>
+<a href="#top">Back to top</a>
+</footer></div>
+
+</body></html>

@@ -1,0 +1,17 @@
+# Omid Amirihosseini
+
+> AI Engineer and Frontier Deployment Engineer based in Türkiye, open to remote AI engineering and frontier deployment opportunities.
+
+## Profile
+- MSc in Computer Science with AI specialization, University of Tabriz.
+- 20+ years of programming experience, 2+ years in applied AI and frontier deployment.
+- 200+ completed projects, including 20+ enterprise projects.
+- Current production AI work at TraQ: retrieval-augmented generation, LLM orchestration, conversational intelligence and AI-powered call analysis.
+- Technical focus: applied AI, RAG, machine learning, AI evaluation, LangChain, Pinecone, TensorFlow, Python and AWS.
+
+## Portfolio
+- [English](https://omidam81.github.io/ai-portfolio/): AI projects, engineering approach, experience, education, testimonials and contact.
+- [Türkçe](https://omidam81.github.io/ai-portfolio/tr/): Turkish version of the same portfolio.
+- [LinkedIn](https://www.linkedin.com/in/omidam81/)
+- [GitHub](https://github.com/omidam81)
+- [Upwork](https://www.upwork.com/freelancers/~013bf85ad571d14306)
