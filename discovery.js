@@ -30,7 +30,7 @@ const COPY={
   promptPlaceholder:'Describe your business problem or answer the question…',
   guided:'Guided interview',ai:'AI discovery · Cloudflare',loading:'Checking AI availability…',fallback:'The live AI service is unavailable. You can still complete this guided interview and review your brief. Your previous messages remain here.',
   waiting:'Considering your answer…',empty:'Please describe your opportunity first.',done:'Review your brief below. You can edit it before sending.',continue:'Continue the interview',progress:n=>n+' of 7 topics addressed',reviewHeading:'Review your project brief',
-  transcript:'Conversation notes',briefTitle:'Project discovery brief',mode:'Interview method',send:'Send approved brief',reset:'Start over',resetConfirm:'Start a new interview? Your unsent answers will be cleared.',network:'The request could not be completed.',limit:'You’ve reached the interview length limit. Review your brief now to share what we have.',max:'Please keep your answer within 2,000 characters.'
+  transcript:'Client’s original statements (verify the draft against these)',draftNote:'AI-generated draft. Verify each claim against your original statements before sending.',briefTitle:'Project discovery brief',mode:'Interview method',send:'Send approved brief',reset:'Start over',resetConfirm:'Start a new interview? Your unsent answers will be cleared.',network:'The request could not be completed.',limit:'You’ve reached the interview length limit. Review your brief now to share what we have.',max:'Please keep your answer within 2,000 characters.'
  },
  tr:{
   labels:['İş hedefi','Kullanıcılar ve iş akışı','Yetkinlikler ve kapsam','Veri ve entegrasyonlar','Başarı ölçütleri','Kısıtlar','Sonraki adımlar'],
@@ -60,7 +60,7 @@ const COPY={
   promptPlaceholder:'İş probleminizi anlatın veya soruyu cevaplayın…',
   guided:'Yönlendirmeli görüşme',ai:'YZ keşfi · Cloudflare',loading:'YZ bağlantısı kontrol ediliyor…',fallback:'Canlı YZ hizmeti şu anda kullanılamıyor. Yönlendirmeli görüşmeye devam edip özetinizi inceleyebilirsiniz. Önceki mesajlarınız burada kalır.',
   waiting:'Yanıtınız değerlendiriliyor…',empty:'Lütfen önce fırsatınızı anlatın.',done:'Özetinizi aşağıda inceleyin. Göndermeden önce düzenleyebilirsiniz.',continue:'Görüşmeye devam et',progress:n=>n+' / 7 konu ele alındı',reviewHeading:'Proje özetinizi inceleyin',
-  transcript:'Görüşme notları',briefTitle:'Proje keşif özeti',mode:'Görüşme yöntemi',send:'Onaylanan özeti gönder',reset:'Baştan başla',resetConfirm:'Yeni görüşme başlatılsın mı? Gönderilmemiş cevaplarınız silinecek.',network:'İstek tamamlanamadı.',limit:'Görüşme uzunluğu sınırına ulaştınız. Elimizdeki bilgileri paylaşmak için özeti inceleyin.',max:'Lütfen yanıtınızı 2.000 karakterin altında tutun.'
+  transcript:'Müşterinin kendi ifadeleri (taslağı bunlarla karşılaştırın)',draftNote:'YZ tarafından hazırlanan taslak. Göndermeden önce her bilgiyi kendi ifadelerinizle karşılaştırın.',briefTitle:'Proje keşif özeti',mode:'Görüşme yöntemi',send:'Onaylanan özeti gönder',reset:'Baştan başla',resetConfirm:'Yeni görüşme başlatılsın mı? Gönderilmemiş cevaplarınız silinecek.',network:'İstek tamamlanamadı.',limit:'Görüşme uzunluğu sınırına ulaştınız. Elimizdeki bilgileri paylaşmak için özeti inceleyin.',max:'Lütfen yanıtınızı 2.000 karakterin altında tutun.'
  }
 };
 function classify(text){
@@ -94,10 +94,14 @@ function step(s,input,skip=false){
 }
 function briefText(s){
  const c=COPY[s.lang];let lines=[c.briefTitle,c.mode+': '+(s.mode==='ai'?c.ai:s.usedAI?c.ai+' / '+c.guided:c.guided),''];
+ if(s.usedAI)lines.push(c.draftNote,'');
  FIELDS.forEach((k,i)=>{lines.push(c.labels[i]+':',s.answers[k]||c.unknown,'');});
- // If a backend failure left earlier unmatched messages, preserve client context
- // without treating those raw notes as confirmed structured requirements.
- if(s.unmapped?.length){lines.push(c.transcript+':',...s.unmapped.map(x=>'- '+x),'');}
+ // Preserve original answers whenever inference was used or a fallback left unmatched details.
+ // The client can edit or remove these before consenting to send the brief.
+ if(s.usedAI||s.unmapped?.length){
+  const original=s.transcript.filter(m=>m.role==='user'&&m.content!==c.skip).map(m=>m.content);
+  if(original.length)lines.push(c.transcript+':',...original.map(x=>'- '+x),'');
+ }
  return lines.join('\n').trim();
 }
 // Export pure state functions for local automated verification without the DOM.
