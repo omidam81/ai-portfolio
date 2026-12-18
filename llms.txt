@@ -15,3 +15,5 @@
 - [LinkedIn](https://www.linkedin.com/in/omidam81/)
 - [GitHub](https://github.com/omidam81)
 - [Upwork](https://www.upwork.com/freelancers/~013bf85ad571d14306)
+- [Contact (English)](https://omidam81.github.io/ai-portfolio/contact.html): Professional inquiries and project collaboration.
+- [İletişim (Türkçe)](https://omidam81.github.io/ai-portfolio/contact-tr.html): İş fırsatları ve proje iş birlikleri.
